@@ -1,0 +1,18 @@
+﻿Student уууу
+{
+"Firstname": "уу",
+"Lastname": "уу",
+"StudentId": "AA 00000210",
+"Course": "2",
+"Gender": "M",
+"BirthDate": "22-01-2025"
+};
+Student eee rrrr
+{
+"Firstname": "eee",
+"Lastname": "rrrr",
+"StudentId": "UU 00220033",
+"Course": "3",
+"Gender": "M",
+"BirthDate": "03-07-2022"
+};
